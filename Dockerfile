@@ -24,7 +24,7 @@
 # `${{service.RAILWAY_PRIVATE_DOMAIN}}` reference renders empty until that
 # service owns a deployment — which would otherwise bake `http://:6060` into
 # nginx on a template's very first boot.
-FROM penpotapp/frontend:2.17.1
+FROM penpotapp/frontend:2.19.5
 
 USER root
 
