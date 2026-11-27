@@ -32,7 +32,7 @@ Everything the upstream image reads still applies. This layer only *defaults*
 `PENPOT_INTERNAL_RESOLVER` when it is unset. Set any of them explicitly to take
 over.
 
-Pinned to Penpot **2.17.1**: the frontend, backend, exporter and MCP server
+Pinned to Penpot **2.19.5**: the frontend, backend, exporter and MCP server
 share a secret-key derivation and an API contract, and the MCP plugin treats a
 version mismatch as incompatible, so all four move together.
 
